@@ -1,0 +1,24 @@
+{
+  "Name": "Raw data of the BabyGlucoLight project",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Original Dataset Authors (see SourceDatasets)"
+  ],
+  "EthicsApprovals": [
+    "The trial was approved by the Institutional Ethics Committee of the University Hospital of Padua (Italy) (4773/AO/19 AOP1813 and 5005/AO/21 AOP2216) and conducted according to the Declaration of Helsinki. (pmc_html:PMC13037429 (doi:10.1117/1.NPh.13.S1.S13008))"
+  ],
+  "ReferencesAndLinks": [
+    "https://researchdata.cab.unipd.it/id/eprint/1676",
+    "https://doi.org/10.1117/1.NPh.13.S1.S13008"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://researchdata.cab.unipd.it/id/eprint/1676",
+      "DOI": "doi:10.25430/researchdata.cab.unipd.it.00001676"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
