@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Original Dataset Authors (see SourceDatasets)": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.25430/researchdata.cab.unipd.it.00001676",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1117/1.NPh.13.S1.S13008",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001039",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001039",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Raw data of the BabyGlucoLight project",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "75.19 GB (2610 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "BIDS-formatted functional near-infrared spectroscopy (fNIRS) recordings from the BabyGlucoLight project, which studied very preterm neonates before and after hyper- and hypoglycemia. The data were originally released by the University of Padua research data repository and are redistributed in BIDS format. They support analyses of task-free functional connectivity and of the effects of glycemic changes on neonatal brain activity.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "preterm neonates"
+    },
+    {
+      "term": "neonates"
+    },
+    {
+      "term": "prematurity"
+    },
+    {
+      "term": "Hypoglycemia",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Hyperglycemia",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Infant, Premature",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "functional connectivity"
+    },
+    {
+      "term": "resting state"
+    }
+  ],
+  "source_hash": "5344c2a5755fcf95435e3b9b401266c89dd22cb2a0621bf7edfa5ff1680146cf"
+}
