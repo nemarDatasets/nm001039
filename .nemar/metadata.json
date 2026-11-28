@@ -1,9 +1,49 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "Raw data of the BabyGlucoLight project",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from the BabyGlucoLight project, which studied very preterm neonates before and after hyper- and hypoglycemia. The data are formatted in BIDS and were originally released via the University of Padua research data repository. The associated publication examines task-free functional connectivity changes related to glycemic fluctuations.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Original Dataset Authors (see SourceDatasets)": {}
+    "Original Dataset Authors (see SourceDatasets)": {},
+    "Sabrina Brigadoi": {
+      "orcid": "0000-0003-3032-7381",
+      "affiliations": [
+        {
+          "name": "University of Padova"
+        }
+      ]
+    },
+    "Elena Priante": {},
+    "Silvia Guiducci": {},
+    "Chiara Lasagni": {},
+    "Elisa Di Giorgio": {},
+    "Guy Antony Perkins": {},
+    "Eugenio Baraldi": {},
+    "Daniele Trevisanuto": {},
+    "Alfonso Galderisi": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "preterm neonates"
+    },
+    {
+      "term": "hypoglycemia"
+    },
+    {
+      "term": "hyperglycemia"
+    },
+    {
+      "term": "functional connectivity"
+    },
+    {
+      "term": "resting state"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.25430/researchdata.cab.unipd.it.00001676",
@@ -13,7 +53,7 @@
     {
       "identifier": "10.1117/1.NPh.13.S1.S13008",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001039",
@@ -26,14 +66,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Raw data of the BabyGlucoLight project",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "75.19 GB (2610 files)"
   ],
@@ -43,42 +80,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "BIDS-formatted functional near-infrared spectroscopy (fNIRS) recordings from the BabyGlucoLight project, which studied very preterm neonates before and after hyper- and hypoglycemia. The data were originally released by the University of Padua research data repository and are redistributed in BIDS format. They support analyses of task-free functional connectivity and of the effects of glycemic changes on neonatal brain activity.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "preterm neonates"
-    },
-    {
-      "term": "neonates"
-    },
-    {
-      "term": "prematurity"
-    },
-    {
-      "term": "Hypoglycemia",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Hyperglycemia",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Infant, Premature",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "functional connectivity"
-    },
-    {
-      "term": "resting state"
-    }
-  ],
-  "source_hash": "5344c2a5755fcf95435e3b9b401266c89dd22cb2a0621bf7edfa5ff1680146cf"
+  "source_hash": "056fc2ee0556972c890d26f7a0eebd371c852fd4780f25e13cb019255fed200b"
 }
