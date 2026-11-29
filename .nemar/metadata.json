@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw data of the BabyGlucoLight project",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from the BabyGlucoLight project, which studied very preterm neonates before and after hyper- and hypoglycemia. The data are formatted in BIDS and were originally released via the University of Padua research data repository. The associated publication examines task-free functional connectivity changes related to glycemic fluctuations.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from the BabyGlucoLight project, collected from very preterm neonates in a clinical setting. The dataset comprises 5325 recordings from 52 participants, organized in BIDS format with multiple sessions and runs per participant. It supports research on neonatal brain functional connectivity around hyper- and hypoglycemia.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,16 +32,20 @@
       "term": "preterm neonates"
     },
     {
-      "term": "hypoglycemia"
-    },
-    {
-      "term": "hyperglycemia"
-    },
-    {
       "term": "functional connectivity"
     },
     {
-      "term": "resting state"
+      "term": "Hypoglycemia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007003"
+    },
+    {
+      "term": "Hyperglycemia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006943"
+    },
+    {
+      "term": "neonatal brain"
     }
   ],
   "related_identifiers": [
@@ -80,5 +84,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "056fc2ee0556972c890d26f7a0eebd371c852fd4780f25e13cb019255fed200b"
+  "methods_description": "Continuous fNIRS acquisitions were recorded in neonates and originally stored as numbered .nirs files, then converted to SNIRF and organized in BIDS by participant, acquisition (session) and consecutive file (run). Ten source files with non-monotonic time vectors were not converted.",
+  "source_hash": "794726d866994a5947e6c70360933252621541c7e41c64a4f99eb88b14bdf15c"
 }
