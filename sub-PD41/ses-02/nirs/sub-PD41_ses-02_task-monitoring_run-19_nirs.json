@@ -1,0 +1,11 @@
+{
+  "TaskName": "monitoring",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 128,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 1570.72,
+  "RecordingType": "continuous",
+  "SamplingFrequencyNote": "SamplingFrequency is 1 / median sample interval: the time vector is not exactly regular; the exact sample times are in the SNIRF time array",
+  "TaskDescription": "Continuous bedside fNIRS monitoring. Source record abstract: \"raw glucose data measured with continuous glucose monitoring during the first days of life in very preterm newborns as well as their simultaneous measured raw brain hemodynamic data with fNIRS\"."
+}

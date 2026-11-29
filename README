@@ -11,3 +11,11 @@ BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.
 ## Ethics Approval
 
 > The trial was approved by the Institutional Ethics Committee of the University Hospital of Padua (Italy) (4773/AO/19 AOP1813 and 5005/AO/21 AOP2216) and conducted according to the Declaration of Helsinki. (pmc_html:PMC13037429 (doi:10.1117/1.NPh.13.S1.S13008))
+
+## Structure of this copy (revised 2026-11-28)
+- One subject per participant code of the source release: `sub-PD<NN>` is the participant code PD<NN> (zip archives PD<NN>.zip, or PD<NN>_1.zip and PD<NN>_2.zip). The release holds 52 participant codes (PD01 to PD60, with gaps).
+- `ses-<k>`: the k-th acquisition of that participant in chronological order of the acquisition start time given in the source file names. The acquisition dates and times themselves are not included in this copy.
+- `run-<k>`: the k-th consecutive file of that acquisition (the source splits each acquisition into numbered .nirs files; the file without a number is run-1).
+- This revision completes the copy: it now holds all 52 participants and 5325 recordings of the release. Earlier revisions held only the archives PD01 to PD35 and labelled each file as a separate subject.
+- Recordings converted earlier were renamed only (each matched to its source file by content: number of samples, number of measurement columns and per-column means of the first 1000 samples); their signal files are unchanged. The SubjectID tag inside those SNIRF files still holds the old label and should be ignored. Recordings added in this revision were converted with the same converter.
+- 10 source file(s) were not converted because their time vector is not strictly increasing (the file cannot be represented as a valid recording without changing its time axis): PD9 01.22.01 (PD09.zip); PD 13 3 18.22.19 (PD13.zip); PD23 15.19.17 (PD23.zip); PD35 19.26.37 (PD35.zip); PD37 19.57.49 (PD37.zip); PD41 21.39.54 (PD41.zip); PD52 17.08.45 (PD52_2.zip); PD54 18.05.05 (PD54.zip); PD56 12.03.55 (PD56.zip); PD57 19.31.56 (PD57.zip).
