@@ -1,3 +1,7 @@
+1.1.2 2026-12-02
+  - README reorganized into standard factual sections preserving all participant/session/run and excluded-file conversion notes; removed false no-licence boilerplate and dangling conversion pointer.
+  - Version in dataset_description.json set to 1.1.2 (was 1.1.1).
+
 1.1.1 2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.

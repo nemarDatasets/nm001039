@@ -1,35 +1,49 @@
 # Raw data of the BabyGlucoLight project
 
-BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.0**.
+## What this dataset is
 
+Continuous bedside functional near-infrared spectroscopy (fNIRS) recordings from 52 very preterm newborns (`sub-PD01` through `sub-PD60`, with gaps) monitored during the first days of life in the BabyGlucoLight clinical trial, released on Research Data Unipd (`doi:10.25430/researchdata.cab.unipd.it.00001676`) alongside Brigadoi et al. (*Neurophotonics* 13(S1):S13008, doi:10.1117/1.NPh.13.S1.S13008).
+
+This deposit holds the full fNIRS modality of the source release: 5,325 continuous SNIRF recordings across 97 participant-sessions (`task-monitoring`), each with 128 continuous-wave amplitude channels (8 sources x 8 detectors at 780.0 nm and 850.0 nm) sampled at 10.0 Hz.
+
+## Source and license
+
+- Source record: https://researchdata.cab.unipd.it/id/eprint/1676 (`doi:10.25430/researchdata.cab.unipd.it.00001676`)
+- License on the source record: CC-BY-4.0 (Creative Commons Attribution 4.0 International)
+- Primary publication: Brigadoi S, Priante E, Guiducci S, Lasagni C, Di Giorgio E, Perkins GA, Baraldi E, Trevisanuto D, Galderisi A. *Neurophotonics* 13(S1):S13008, https://doi.org/10.1117/1.NPh.13.S1.S13008 (PMC13037429)
+
+## Contents
+
+- Participants: 52 (`sub-PD01` through `sub-PD60`, with gaps; `participants.tsv` maps `participant_id` to upstream archive code `source_id`, documented in `participants.json`).
+- Sessions and recordings: 97 sessions and 5,325 continuous SNIRF recordings (`nirs/`, `task-monitoring`), sampled at 10.0 Hz.
+- Channels and optodes: 128 continuous-wave amplitude channels (`NIRSCWAMPLITUDE`, 8 sources x 8 detectors, nominal wavelengths 780.0 nm and 850.0 nm; `units` = `n/a`). Flat 2-D probe layouts (`x`, `y`; `z` absent) are stored in 97 session-level `*_coordsystem.json` / `*_optodes.tsv` files (`NIRSCoordinateSystem`: `Other`, `NIRSCoordinateUnits`: `n/a`).
+- Structure of this copy (revised 2026-11-28):
+  - One subject per participant code of the source release: `sub-PD<NN>` is the participant code `PD<NN>` (zip archives `PD<NN>.zip`, or `PD<NN>_1.zip` and `PD<NN>_2.zip`). The release holds 52 participant codes (`PD01` to `PD60`, with gaps).
+  - `ses-<k>`: the k-th acquisition of that participant in chronological order of the acquisition start time given in the source file names. The acquisition dates and times themselves are not included in this copy.
+  - `run-<k>`: the k-th consecutive file of that acquisition (the source splits each acquisition into numbered `.nirs` files; the file without a number is `run-1`).
+  - This release holds all 52 participants and 5,325 recordings of the source release (earlier revisions held only archives `PD01` to `PD35`).
+
+## Conversion
+
+Each source `.nirs` file from the Research Data Unipd participant zip archives (`doi:10.25430/researchdata.cab.unipd.it.00001676`) was converted into BIDS-NIRS SNIRF format (`sub-PD<NN>/ses-<k>/nirs/`) without filtering, resampling, or modifying the optical intensity signals. Recordings converted in the initial revision were renamed only (matched to their source file by sample count, channel count, and per-column means of the first 1,000 samples) with signal arrays unchanged; newly added participants (`PD36`-`PD60`) were converted with the same converter. Continuous glucose monitoring (CGM) files from the source record remain at Research Data Unipd.
+
+## Known limitations
+
+- 10 source file(s) were not converted because their time vector is not strictly increasing (the file cannot be represented as a valid recording without changing its time axis): `PD9 01.22.01` (`PD09.zip`); `PD 13 3 18.22.19` (`PD13.zip`); `PD23 15.19.17` (`PD23.zip`); `PD35 19.26.37` (`PD35.zip`); `PD37 19.57.49` (`PD37.zip`); `PD41 21.39.54` (`PD41.zip`); `PD52 17.08.45` (`PD52_2.zip`); `PD54 18.05.05` (`PD54.zip`); `PD56 12.03.55` (`PD56.zip`); `PD57 19.31.56` (`PD57.zip`).
+- The internal `SubjectID` tag inside earlier-converted SNIRF files still holds the pre-reorganization label and should be ignored in favor of the BIDS filename and `participants.tsv`.
+- Acquisition timestamps from upstream filenames are omitted for privacy; chronological order is preserved via `ses-<k>` and `run-<k>`.
+- Probe coordinates are flat 2-D (`z` absent, `NIRSCoordinateUnits` = `n/a`); physical intensity units are `n/a`. Only one recording includes a discrete `*_events.tsv` file.
+
+## Ethics
+
+> The trial was approved by the Institutional Ethics Committee of the University Hospital of Padua (Italy) (4773/AO/19 AOP1813 and 5005/AO/21 AOP2216) and conducted according to the Declaration of Helsinki.
+
+Source: https://doi.org/10.1117/1.NPh.13.S1.S13008 (Europe PMC PMC13037429).
 
 ## Citation and contact
 
-Sabrina Brigadoi, Elena Priante, Silvia Guiducci, Chiara Lasagni, Elisa Di Giorgio, Guy Antony Perkins, Eugenio Baraldi, Daniele Trevisanuto, Alfonso Galderisi. "Raw data of the BabyGlucoLight project". https://researchdata.cab.unipd.it/id/eprint/1676. This deposit is a signal-identical BIDS conversion of that release.
-
-## Source & Attribution
-
-- **Source URL:** https://researchdata.cab.unipd.it/id/eprint/1676
-- **Source DOI:** 10.25430/researchdata.cab.unipd.it.00001676
-- **License:** CC-BY-4.0
-
-## Ethics Approval
-
-> The trial was approved by the Institutional Ethics Committee of the University Hospital of Padua (Italy) (4773/AO/19 AOP1813 and 5005/AO/21 AOP2216) and conducted according to the Declaration of Helsinki. (pmc_html:PMC13037429 (doi:10.1117/1.NPh.13.S1.S13008))
-
-## Structure of this copy (revised 2026-11-28)
-- One subject per participant code of the source release: `sub-PD<NN>` is the participant code PD<NN> (zip archives PD<NN>.zip, or PD<NN>_1.zip and PD<NN>_2.zip). The release holds 52 participant codes (PD01 to PD60, with gaps).
-- `ses-<k>`: the k-th acquisition of that participant in chronological order of the acquisition start time given in the source file names. The acquisition dates and times themselves are not included in this copy.
-- `run-<k>`: the k-th consecutive file of that acquisition (the source splits each acquisition into numbered .nirs files; the file without a number is run-1).
-- This revision completes the copy: it now holds all 52 participants and 5325 recordings of the release. Earlier revisions held only the archives PD01 to PD35 and labelled each file as a separate subject.
-- Recordings converted earlier were renamed only (each matched to its source file by content: number of samples, number of measurement columns and per-column means of the first 1000 samples); their signal files are unchanged. The SubjectID tag inside those SNIRF files still holds the old label and should be ignored. Recordings added in this revision were converted with the same converter.
-- 10 source file(s) were not converted because their time vector is not strictly increasing (the file cannot be represented as a valid recording without changing its time axis): PD9 01.22.01 (PD09.zip); PD 13 3 18.22.19 (PD13.zip); PD23 15.19.17 (PD23.zip); PD35 19.26.37 (PD35.zip); PD37 19.57.49 (PD37.zip); PD41 21.39.54 (PD41.zip); PD52 17.08.45 (PD52_2.zip); PD54 18.05.05 (PD54.zip); PD56 12.03.55 (PD56.zip); PD57 19.31.56 (PD57.zip).
-
-## Licence and ethics status (2026-12-01)
-
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: The trial was approved by the Institutional Ethics Committee of the University Hospital of Padua (Italy) (4773/AO/19 AOP1813 and 5005/AO/21 AOP2216) and conducted according to the Declaration of Helsinki. (pmc_html:PMC13037429 (doi:10.1117/1.NPh.13.S1.S13008)).
+Sabrina Brigadoi, Elena Priante, Silvia Guiducci, Chiara Lasagni, Elisa Di Giorgio, Guy Antony Perkins, Eugenio Baraldi, Daniele Trevisanuto, Alfonso Galderisi. "Raw data of the BabyGlucoLight project". Research Data Unipd, https://researchdata.cab.unipd.it/id/eprint/1676 (`doi:10.25430/researchdata.cab.unipd.it.00001676`), and *Neurophotonics* 13(S1):S13008, https://doi.org/10.1117/1.NPh.13.S1.S13008.
 
 ## At a glance
 
-- 52 participant(s); 5325 SNIRF recording(s); task(s): monitoring; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
+- 52 participant(s); 97 sessions; 5,325 SNIRF recording(s); 128 CW-amplitude channels (8 sources, 8 detectors; 780/850 nm) at 10.0 Hz; task(s): monitoring (conversion is signal-identical; details in Conversion above).
