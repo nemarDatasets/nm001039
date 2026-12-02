@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw data of the BabyGlucoLight project",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from the BabyGlucoLight project, collected from very preterm neonates in a clinical setting. The dataset comprises 5325 recordings from 52 participants, organized in BIDS format with multiple sessions and runs per participant. It supports research on neonatal brain functional connectivity around hyper- and hypoglycemia.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from the BabyGlucoLight project, collected in very preterm neonates monitored at the University Hospital of Padua. The BIDS dataset contains 5325 SNIRF recordings from 52 participants, sampled at 10 Hz, and is a signal-identical conversion of the original institutional data release. It supports analysis of cerebral hemodynamics and functional connectivity in relation to glycemic changes.",
+  "methods_description": "Continuous fNIRS monitoring of neonates sampled at 10 Hz. Each acquisition was split into numbered .nirs files, which were converted to SNIRF and organized in BIDS by participant, session (chronological acquisition) and run.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,9 +33,6 @@
       "term": "preterm neonates"
     },
     {
-      "term": "functional connectivity"
-    },
-    {
       "term": "Hypoglycemia",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D007003"
@@ -45,7 +43,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D006943"
     },
     {
-      "term": "neonatal brain"
+      "term": "functional connectivity"
+    },
+    {
+      "term": "neonatal brain monitoring"
     }
   ],
   "related_identifiers": [
@@ -76,7 +77,7 @@
     "nirs"
   ],
   "sizes": [
-    "75.19 GB (2610 files)"
+    "154 GB (5326 files)"
   ],
   "formats": [
     ".json",
@@ -84,6 +85,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Continuous fNIRS acquisitions were recorded in neonates and originally stored as numbered .nirs files, then converted to SNIRF and organized in BIDS by participant, acquisition (session) and consecutive file (run). Ten source files with non-monotonic time vectors were not converted.",
-  "source_hash": "794726d866994a5947e6c70360933252621541c7e41c64a4f99eb88b14bdf15c"
+  "source_hash": "13f361fa28613fe9f8fa7a84f9361faa96237d0eda7d77a2558f92f48e948a14"
 }
