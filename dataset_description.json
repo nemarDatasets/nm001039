@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.1.0",
+  "Version": "1.1.1",
   "Authors": [
     "Sabrina Brigadoi",
     "Elena Priante",
@@ -25,7 +25,7 @@
   "SourceDatasets": [
     {
       "URL": "https://researchdata.cab.unipd.it/id/eprint/1676",
-      "DOI": "doi:10.25430/researchdata.cab.unipd.it.00001676"
+      "DOI": "10.25430/researchdata.cab.unipd.it.00001676"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
