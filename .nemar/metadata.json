@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw data of the BabyGlucoLight project",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from the BabyGlucoLight project, collected in very preterm neonates monitored at the University Hospital of Padua. The BIDS dataset contains 5325 SNIRF recordings from 52 participants, sampled at 10 Hz, and is a signal-identical conversion of the original institutional data release. It supports analysis of cerebral hemodynamics and functional connectivity in relation to glycemic changes.",
-  "methods_description": "Continuous fNIRS monitoring of neonates sampled at 10 Hz. Each acquisition was split into numbered .nirs files, which were converted to SNIRF and organized in BIDS by participant, session (chronological acquisition) and run.",
+  "description": "Continuous bedside functional near-infrared spectroscopy (fNIRS) recordings from 52 very preterm newborns monitored during the first days of life in the BabyGlucoLight clinical trial. The dataset contains 5,325 continuous-wave SNIRF recordings across 97 sessions, with 128 amplitude channels at 780 and 850 nm sampled at 10 Hz. It supports research on neonatal cerebral functional connectivity and the effects of glycemic variation in very preterm infants.",
+  "methods_description": "Bedside continuous-wave fNIRS (8 sources x 8 detectors, 780 and 850 nm, 10 Hz) was recorded from very preterm neonates during the first days of life. Source .nirs files from Research Data Unipd were converted to BIDS-NIRS SNIRF format without filtering, resampling, or modification of the optical intensity signals.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,23 +30,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "preterm neonates"
+      "term": "preterm infants"
     },
     {
-      "term": "Hypoglycemia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007003"
-    },
-    {
-      "term": "Hyperglycemia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006943"
+      "term": "neonatal brain monitoring"
     },
     {
       "term": "functional connectivity"
     },
     {
-      "term": "neonatal brain monitoring"
+      "term": "glycemia"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -85,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "13f361fa28613fe9f8fa7a84f9361faa96237d0eda7d77a2558f92f48e948a14"
+  "source_hash": "0752a9e2af3065f249c20efcff082622787f0a6c05674fa3eafa52698d8c4c51"
 }
