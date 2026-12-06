@@ -1,16 +1,24 @@
-# Raw data of the BabyGlucoLight project
+# BabyGlucoLight: Raw fNIRS/DOT Recordings
 
 ## What this dataset is
 
-Continuous bedside functional near-infrared spectroscopy (fNIRS) recordings from 52 very preterm newborns (`sub-PD01` through `sub-PD60`, with gaps) monitored during the first days of life in the BabyGlucoLight clinical trial, released on Research Data Unipd (`doi:10.25430/researchdata.cab.unipd.it.00001676`) alongside Brigadoi et al. (*Neurophotonics* 13(S1):S13008, doi:10.1117/1.NPh.13.S1.S13008).
+Continuous bedside functional near-infrared spectroscopy (fNIRS) recordings from 52 very preterm newborns (`sub-PD01` through `sub-PD60`, with gaps) monitored during the first days of life in the BabyGlucoLight clinical trial, converted from the Research Data Unipd record "Raw data of the BabyGlucoLight project" (`doi:10.25430/researchdata.cab.unipd.it.00001676`).
 
 This deposit holds the successfully converted subset of the fNIRS modality of the source release (5,325 converted recordings; 10 further source files could not be converted, see Known limitations): continuous SNIRF recordings across 97 participant-sessions (`task-monitoring`), each with 128 continuous-wave amplitude channels (8 sources x 8 detectors at 780.0 nm and 850.0 nm) sampled at 10.0 Hz.
+
+## What this conversion includes
+
+- Source record: "Raw data of the BabyGlucoLight project" (Brigadoi et al., Research Data Unipd, 2025), https://researchdata.cab.unipd.it/id/eprint/1676 (`doi:10.25430/researchdata.cab.unipd.it.00001676`). The record has no version number; its landing page lists 63 files and was last modified on 3 December 2025, before this conversion was made.
+- Source files converted: the 59 participant zip archives of the record (`PD<NN>.zip`, or `PD<NN>_1.zip` and `PD<NN>_2.zip` for 7 of the participant codes), covering 52 participant codes. Together they hold 5,335 `.nirs` files, which according to the source readme are the recordings of the NTS device. 5,325 of them were converted; 10 were not (see Known limitations).
+- Modality: fNIRS/DOT only. Each converted file is a continuous-wave raw optical intensity recording at 780 nm and 850 nm, written as SNIRF (`*_nirs.snirf`) with BIDS-NIRS sidecars (`*_nirs.json`, `*_channels.tsv`, and session-level `*_optodes.tsv` / `*_coordsystem.json`). No haemoglobin concentrations, reconstructed images or other derived data are included.
+- Not included (they remain at Research Data Unipd under the same DOI): `CGM.xlsx` (continuous glucose monitoring data), `Database clinico e metabolomica.xlsx` (clinical and metabolomic data), `neurodevelopment.zip` (neurodevelopmental outcome raw data at 12 and 24 months) and the record's `readme.txt`; the acquisition dates and times contained in the source `.nirs` file names; and the 10 unconverted `.nirs` files.
+- Separate resting-state subset: DOT data from the same trial used for resting-state functional connectivity (rsFC) were released separately on Research Data Unipd as "fNIRS (DOT) data of the BabyGlucoLight clinical trial for rsFC" (Perkins et al., 2025, `doi:10.25430/researchdata.cab.unipd.it.00001655`); its record describes it as reconstructed HbO and HbR images of the included patients for the first and last rsFC time windows. That record, which is also available on NEMAR as a separate dataset, is not a source of this conversion; this dataset contains only the raw intensity recordings of record 1676.
 
 ## Source and license
 
 - Source record: https://researchdata.cab.unipd.it/id/eprint/1676 (`doi:10.25430/researchdata.cab.unipd.it.00001676`)
 - License on the source record: CC-BY-4.0 (Creative Commons Attribution 4.0 International)
-- Primary publication: Brigadoi S, Priante E, Guiducci S, Lasagni C, Di Giorgio E, Perkins GA, Baraldi E, Trevisanuto D, Galderisi A. *Neurophotonics* 13(S1):S13008, https://doi.org/10.1117/1.NPh.13.S1.S13008 (PMC13037429)
+- Related publication from the same trial (source of the ethics statement below): Perkins GA, Bianco G, Guiducci S, De Pietri E, Res G, Savio F, Trevisanuto D, Priante E, Baraldi E, Galderisi A, Brigadoi S. "Task-free functional connectivity changes before and after hyper- and hypoglycemia in very preterm neonates." *Neurophotonics* 13(S1):S13008 (2026), https://doi.org/10.1117/1.NPh.13.S1.S13008 (PMC13037429). Its data availability statement points to the separate resting-state record (`doi:10.25430/researchdata.cab.unipd.it.00001655`), not to the source record of this dataset.
 
 ## Contents
 
@@ -42,7 +50,7 @@ Source: https://doi.org/10.1117/1.NPh.13.S1.S13008 (Europe PMC PMC13037429).
 
 ## Citation and contact
 
-Sabrina Brigadoi, Elena Priante, Silvia Guiducci, Chiara Lasagni, Elisa Di Giorgio, Guy Antony Perkins, Eugenio Baraldi, Daniele Trevisanuto, Alfonso Galderisi. "Raw data of the BabyGlucoLight project". Research Data Unipd, https://researchdata.cab.unipd.it/id/eprint/1676 (`doi:10.25430/researchdata.cab.unipd.it.00001676`), and *Neurophotonics* 13(S1):S13008, https://doi.org/10.1117/1.NPh.13.S1.S13008.
+Sabrina Brigadoi, Elena Priante, Silvia Guiducci, Chiara Lasagni, Elisa Di Giorgio, Guy Antony Perkins, Eugenio Baraldi, Daniele Trevisanuto, Alfonso Galderisi. "Raw data of the BabyGlucoLight project". Research Data Unipd, 2025, https://researchdata.cab.unipd.it/id/eprint/1676 (`doi:10.25430/researchdata.cab.unipd.it.00001676`). The related trial publication is listed under Source and license.
 
 ## At a glance
 
