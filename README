@@ -12,13 +12,15 @@ This deposit holds the successfully converted subset of the fNIRS modality of th
 - Source files converted: the 59 participant zip archives of the record (`PD<NN>.zip`, or `PD<NN>_1.zip` and `PD<NN>_2.zip` for 7 of the participant codes), covering 52 participant codes. Together they hold 5,335 `.nirs` files, which according to the source readme are the recordings of the NTS device. 5,325 of them were converted; 10 were not (see Known limitations).
 - Modality: fNIRS/DOT only. Each converted file is a continuous-wave raw optical intensity recording at 780 nm and 850 nm, written as SNIRF (`*_nirs.snirf`) with BIDS-NIRS sidecars (`*_nirs.json`, `*_channels.tsv`, and session-level `*_optodes.tsv` / `*_coordsystem.json`). No haemoglobin concentrations, reconstructed images or other derived data are included.
 - Not included (they remain at Research Data Unipd under the same DOI): `CGM.xlsx` (continuous glucose monitoring data), `Database clinico e metabolomica.xlsx` (clinical and metabolomic data), `neurodevelopment.zip` (neurodevelopmental outcome raw data at 12 and 24 months) and the record's `readme.txt`; the acquisition dates and times contained in the source `.nirs` file names; and the 10 unconverted `.nirs` files.
-- Separate resting-state subset: DOT data from the same trial used for resting-state functional connectivity (rsFC) were released separately on Research Data Unipd as "fNIRS (DOT) data of the BabyGlucoLight clinical trial for rsFC" (Perkins et al., 2025, `doi:10.25430/researchdata.cab.unipd.it.00001655`); its record describes it as reconstructed HbO and HbR images of the included patients for the first and last rsFC time windows. That record, which is also available on NEMAR as a separate dataset, is not a source of this conversion; this dataset contains only the raw intensity recordings of record 1676.
+- Separate subsets of the same trial: two other Research Data Unipd records hold data from the same trial and are not sources of this conversion. "fNIRS (DOT) data of the BabyGlucoLight clinical trial for rsFC" (Perkins et al., 2025, `doi:10.25430/researchdata.cab.unipd.it.00001655`) holds per-patient NIRS data for the first and last resting-state functional connectivity (rsFC) time windows of 12 patients, and is also available on NEMAR as a separate dataset. "fNIRS & glucose hypoglycemic data of the BabyGlucoLight clinical trial" (Perkins et al., 2025, `doi:10.25430/researchdata.cab.unipd.it.00001518`) is a further separate record.
+- Participants: "In total, 60 patients were recruited, with CGM and DOT data successfully collected in 52 patients (8 patients had problems with the CGM device, and no CGM data were recorded)" (Perkins et al. 2026, *Neurophotonics* 13(S1):S13008). The source record holds 52 participant codes, all converted here.
 
 ## Source and license
 
 - Source record: https://researchdata.cab.unipd.it/id/eprint/1676 (`doi:10.25430/researchdata.cab.unipd.it.00001676`)
 - License on the source record: CC-BY-4.0 (Creative Commons Attribution 4.0 International)
-- Related publication from the same trial (source of the ethics statement below): Perkins GA, Bianco G, Guiducci S, De Pietri E, Res G, Savio F, Trevisanuto D, Priante E, Baraldi E, Galderisi A, Brigadoi S. "Task-free functional connectivity changes before and after hyper- and hypoglycemia in very preterm neonates." *Neurophotonics* 13(S1):S13008 (2026), https://doi.org/10.1117/1.NPh.13.S1.S13008 (PMC13037429). Its data availability statement points to the separate resting-state record (`doi:10.25430/researchdata.cab.unipd.it.00001655`), not to the source record of this dataset.
+- Publication whose data availability statement points to this record ("all the raw data of the BabyGlucoLight clinical trial are deposited: https://researchdata.cab.unipd.it/id/eprint/1676"); source of the ethics statement below: Lasagni C, Cusinato M, Guiducci S, Avagliano L, Tolettini B, Res G, Savio F, Trevisanuto D, Priante E, Baraldi E, Galderisi A, Brigadoi S, Di Giorgio E. "Neurobehavioral outcomes at 12 months in very preterm infants monitored with continuous glucose monitoring at birth compared with full-term infants." *Scientific Reports* 16:9489 (2026), https://doi.org/10.1038/s41598-026-37286-4 (PMC13005029). Its analysis uses the glucose monitoring and neurodevelopmental parts of the trial, not these fNIRS recordings.
+- Related publication from the same trial: Perkins GA, Bianco G, Guiducci S, De Pietri E, Res G, Savio F, Trevisanuto D, Priante E, Baraldi E, Galderisi A, Brigadoi S. "Task-free functional connectivity changes before and after hyper- and hypoglycemia in very preterm neonates." *Neurophotonics* 13(S1):S13008 (2026), https://doi.org/10.1117/1.NPh.13.S1.S13008 (PMC13037429). Its data availability statement points to the separate resting-state record (`doi:10.25430/researchdata.cab.unipd.it.00001655`), not to the source record of this dataset.
 
 ## Contents
 
@@ -44,19 +46,19 @@ Each source `.nirs` file from the Research Data Unipd participant zip archives (
 
 ## Ethics
 
-> The trial was approved by the Institutional Ethics Committee of the University Hospital of Padua (Italy) (4773/AO/19 AOP1813 and 5005/AO/21 AOP2216) and conducted according to the Declaration of Helsinki.
+> The trial was approved by the Institutional Ethics Committee of the University Hospital of Padova (4773/AO/19 AOP1813 and 5005/AO/21AOP2216) and conducted according to the Declaration of Helsinki.
 
-Source: https://doi.org/10.1117/1.NPh.13.S1.S13008 (Europe PMC PMC13037429).
+Source: Lasagni et al. 2026, *Scientific Reports* 16:9489, https://doi.org/10.1038/s41598-026-37286-4 (Europe PMC PMC13005029).
 
 ## Citation and contact
 
-Sabrina Brigadoi, Elena Priante, Silvia Guiducci, Chiara Lasagni, Elisa Di Giorgio, Guy Antony Perkins, Eugenio Baraldi, Daniele Trevisanuto, Alfonso Galderisi. "Raw data of the BabyGlucoLight project". Research Data Unipd, 2025, https://researchdata.cab.unipd.it/id/eprint/1676 (`doi:10.25430/researchdata.cab.unipd.it.00001676`). The related trial publication is listed under Source and license.
+Sabrina Brigadoi, Elena Priante, Silvia Guiducci, Chiara Lasagni, Elisa Di Giorgio, Guy Antony Perkins, Eugenio Baraldi, Daniele Trevisanuto, Alfonso Galderisi. "Raw data of the BabyGlucoLight project". Research Data Unipd, 2025, https://researchdata.cab.unipd.it/id/eprint/1676 (`doi:10.25430/researchdata.cab.unipd.it.00001676`). Please also cite Lasagni et al. 2026, *Scientific Reports* 16:9489 (doi:10.1038/s41598-026-37286-4), whose data availability statement points to this record.
 
 ## At a glance
 
-- 52 participant(s); 97 sessions; 5,325 SNIRF recording(s); 128 CW-amplitude channels (8 sources, 8 detectors; 780/850 nm) at 10.0 Hz; task(s): monitoring (conversion is signal-identical; details in Conversion above).
+- 52 participant(s); 97 sessions; 5,325 SNIRF recording(s); 128 CW-amplitude channels (8 sources, 8 detectors; 780/850 nm) at 10.0 Hz; task(s): monitoring (conversion details in Conversion above).
 
-## Licence and ethics status (2026-12-05)
+## Licence and ethics status (2026-12-07)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The trial was approved by the Institutional Ethics Committee of the University Hospital of Padua (Italy) (4773/AO/19 AOP1813 and 5005/AO/21 AOP2216) and conducted according to the Declaration of Helsinki. (pmc_html:PMC13037429 (doi:10.1117/1.NPh.13.S1.S13008)).
+- Ethics approvals recorded in dataset_description.json: The trial was approved by the Institutional Ethics Committee of the University Hospital of Padova (4773/AO/19 AOP1813 and 5005/AO/21AOP2216) and conducted according to the Declaration of Helsinki. (pmc_html:PMC13005029 (doi:10.1038/s41598-026-37286-4)).

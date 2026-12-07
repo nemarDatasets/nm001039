@@ -1,3 +1,10 @@
+1.1.5 2026-12-07
+  - EthicsApprovals, README Ethics and Licence and ethics status: the approval sentence is now quoted verbatim from Lasagni et al. 2026, Scientific Reports 16:9489 (doi:10.1038/s41598-026-37286-4, PMC13005029), the paper whose data availability statement points to the source record eprint 1676 (was the same trial approval quoted from the Neurophotonics paper, whose data are record 1655).
+  - ReferencesAndLinks, README Source and license and Citation, HowToAcknowledge: Lasagni et al. 2026 added as the publication pointing to this record; the Neurophotonics 13(S1):S13008 paper stays as a related paper from the same trial. HowToAcknowledge now names the source release DOI and that paper.
+  - README "What this conversion includes": record 1655 described from its landing page (per-patient NIRS data for the first and last rsFC time windows) without a contrast to this dataset; the separate record doi:10.25430/researchdata.cab.unipd.it.00001518 named by title and DOI; quoted sentence that 60 patients were recruited and CGM and DOT data were collected in 52.
+  - README "At a glance": removed the unverified "conversion is signal-identical" phrase.
+  - Version in dataset_description.json set to 1.1.5 (was 1.1.4).
+
 1.1.4 2026-12-06
   - Name in dataset_description.json and the README title set to "BabyGlucoLight: Raw fNIRS/DOT Recordings", the wording requested in the publication review, to distinguish this fNIRS/DOT subset from the full study deposit and the separate resting-state record. This deliberately differs from the source record title, which is kept in the README description and citation: "Raw data of the BabyGlucoLight project" (doi:10.25430/researchdata.cab.unipd.it.00001676). SourceDatasets and ReferencesAndLinks unchanged.
   - README: new section "What this conversion includes" (source record, the 59 participant zip archives with 5,335 .nirs files of which 5,325 were converted, fNIRS/DOT only as SNIRF, the source files not included, and the separate resting-state record doi:10.25430/researchdata.cab.unipd.it.00001655).
