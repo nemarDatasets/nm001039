@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BabyGlucoLight: Raw fNIRS/DOT Recordings",
-  "description": "Continuous bedside functional near-infrared spectroscopy (fNIRS/DOT) recordings from 52 very preterm newborns monitored during the first days of life in the BabyGlucoLight clinical trial. The dataset contains raw continuous-wave optical intensity recordings (780 and 850 nm, 128 channels, 10 Hz) across 97 sessions, converted to BIDS-NIRS SNIRF format without modification of the signals. It supports research on neonatal brain monitoring and the effects of glycemic variation on cerebral hemodynamics.",
-  "methods_description": "Continuous-wave fNIRS recordings were acquired at the bedside with an 8-source by 8-detector probe at 780 and 850 nm, sampled at 10 Hz. Source .nirs files were converted to SNIRF with BIDS-NIRS sidecars without filtering, resampling, or alteration of the intensity signals.",
+  "description": "Continuous bedside functional near-infrared spectroscopy (fNIRS/DOT) recordings from 52 very preterm newborns monitored during the first days of life in the BabyGlucoLight clinical trial. The dataset contains 5,325 raw continuous-wave SNIRF recordings across 97 sessions, with 128 channels at 780 and 850 nm sampled at 10 Hz. It is a BIDS conversion of the Research Data Unipd release of the trial's raw data, and it includes no derived haemoglobin or image data.",
+  "methods_description": "Continuous-wave fNIRS/DOT recordings were acquired at the bedside with 8 sources and 8 detectors (780 and 850 nm) at 10 Hz in very preterm neonates. Source .nirs files were converted to BIDS-NIRS SNIRF without filtering or resampling. Sessions are ordered chronologically, and runs correspond to consecutive files within an acquisition.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,10 +36,10 @@
       "term": "preterm infants"
     },
     {
-      "term": "neonatal brain monitoring"
+      "term": "glucose monitoring"
     },
     {
-      "term": "glycemia"
+      "term": "neonatal brain monitoring"
     },
     {
       "term": "Infant, Premature",
@@ -77,6 +77,16 @@
       "identifier": "10.25430/researchdata.cab.unipd.it.00001655",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41598-026-37286-4",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.25430/researchdata.cab.unipd.it.00001518",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -93,5 +103,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "9df60ab5e2b1c21e2e718628c13abae7ccba515d6c13621a6b6aa1a8552fece0"
+  "source_hash": "97ebe67988d99ef29eac414c9e3cacdd93cb4a887d9f9cec927f6d4cf1fba2f0"
 }
