@@ -1,3 +1,6 @@
+1.1.6 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.1.5 2026-12-07
   - EthicsApprovals, README Ethics and Licence and ethics status: the approval sentence is now quoted verbatim from Lasagni et al. 2026, Scientific Reports 16:9489 (doi:10.1038/s41598-026-37286-4, PMC13005029), the paper whose data availability statement points to the source record eprint 1676 (was the same trial approval quoted from the Neurophotonics paper, whose data are record 1655).
   - ReferencesAndLinks, README Source and license and Citation, HowToAcknowledge: Lasagni et al. 2026 added as the publication pointing to this record; the Neurophotonics 13(S1):S13008 paper stays as a related paper from the same trial. HowToAcknowledge now names the source release DOI and that paper.
