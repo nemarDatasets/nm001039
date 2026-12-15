@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BabyGlucoLight: Raw fNIRS/DOT Recordings",
-  "description": "Continuous bedside functional near-infrared spectroscopy (fNIRS/DOT) recordings from 52 very preterm newborns monitored during the first days of life in the BabyGlucoLight clinical trial. The dataset contains 5,325 raw continuous-wave SNIRF recordings across 97 sessions, with 128 channels at 780 and 850 nm sampled at 10 Hz. It is a BIDS conversion of the Research Data Unipd release of the trial's raw data, and it includes no derived haemoglobin or image data.",
-  "methods_description": "Continuous-wave fNIRS/DOT recordings were acquired at the bedside with 8 sources and 8 detectors (780 and 850 nm) at 10 Hz in very preterm neonates. Source .nirs files were converted to BIDS-NIRS SNIRF without filtering or resampling. Sessions are ordered chronologically, and runs correspond to consecutive files within an acquisition.",
+  "description": "Continuous bedside functional near-infrared spectroscopy (fNIRS/DOT) recordings from 52 very preterm newborns monitored during the first days of life in the BabyGlucoLight clinical trial. The dataset contains 5,325 raw continuous-wave SNIRF recordings across 97 sessions, with 128 channels at 780 and 850 nm sampled at 10 Hz. It is a BIDS-NIRS conversion of the Research Data Unipd release of the trial's raw data.",
+  "methods_description": "Continuous-wave fNIRS/DOT recordings were acquired at the bedside with an NTS device (8 sources x 8 detectors, 780 and 850 nm, 10 Hz). Source .nirs files were converted to SNIRF with BIDS-NIRS sidecars, without filtering or resampling of the optical intensity signals.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,23 +33,19 @@
       "term": "diffuse optical tomography"
     },
     {
-      "term": "preterm infants"
-    },
-    {
-      "term": "glucose monitoring"
-    },
-    {
-      "term": "neonatal brain monitoring"
-    },
-    {
       "term": "Infant, Premature",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D007234"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "neonatal monitoring"
+    },
+    {
+      "term": "glucose"
+    },
+    {
+      "term": "clinical trial"
     }
   ],
   "related_identifiers": [
@@ -103,5 +99,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "97ebe67988d99ef29eac414c9e3cacdd93cb4a887d9f9cec927f6d4cf1fba2f0"
+  "source_hash": "a2dc4739ed45de1cbf96c23b9043021498f7bfb3b032935bbced3fe25d47eac2"
 }
