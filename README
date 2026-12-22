@@ -30,7 +30,7 @@ This deposit holds the successfully converted subset of the fNIRS modality of th
 - Structure of this copy (revised 2026-11-28):
   - One subject per participant code of the source release: `sub-PD<NN>` is the participant code `PD<NN>` (zip archives `PD<NN>.zip`, or `PD<NN>_1.zip` and `PD<NN>_2.zip`). The release holds 52 participant codes (`PD01` to `PD60`, with gaps).
   - `ses-<k>`: the k-th acquisition of that participant in chronological order of the acquisition start time given in the source file names. The acquisition dates and times themselves are not included in this copy.
-  - `run-<k>`: the k-th consecutive file of that acquisition (the source splits each acquisition into numbered `.nirs` files; the file without a number is `run-1`).
+  - `run-<k>`: the file's number in the source acquisition plus 1 (the source splits each acquisition into numbered `.nirs` files; the file without a number is `run-1`). Run numbers therefore need not start at 1 or be consecutive: 11 of the 97 sessions start above `run-1`, and 441 numbers below a session's highest run are unused, because this release has no file converted under them.
   - This release holds all 52 participants and 5325 successfully converted recordings of the source release (10 further source files could not be converted) (earlier revisions held only archives `PD01` to `PD35`).
 
 ## Conversion

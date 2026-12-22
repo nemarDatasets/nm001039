@@ -2,6 +2,7 @@
   - Regenerated /nirs*/metaDataTags/SubjectID across all 2609 mismatched SNIRF files (28 participants) to match their BIDS participant_id and file names (2716 files already matched; 5325/5325 verified in agreement), and removed the README sentence instructing readers to ignore SubjectID.
   - Removed the redundant source_id crosswalk column from participants.tsv and aligned participants.json.
   - Pinned SourceDatasets Version to 2025-12-03, added the official CC-BY-4.0 LICENSE and .gitattributes, removed internal prefixes from EthicsApprovals and changelog entries, normalized changelog tabs, and generated regular-Git derivatives/neuralreport/.
+  - README: run-<k> is described as the source file number plus 1, with the gaps in run numbering stated.
 
 1.1.6	2026-12-15
   - Bumped version and updated CHANGES date to 2026-12-15.
