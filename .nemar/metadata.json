@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BabyGlucoLight: Raw fNIRS/DOT Recordings",
-  "description": "Continuous bedside functional near-infrared spectroscopy (fNIRS/DOT) recordings from 52 very preterm newborns monitored during the first days of life in the BabyGlucoLight clinical trial. The dataset contains 5,325 raw continuous-wave SNIRF recordings across 97 sessions, with 128 channels at 780 and 850 nm sampled at 10 Hz. It is a BIDS-NIRS conversion of the Research Data Unipd release of the trial's raw data.",
-  "methods_description": "Continuous-wave fNIRS/DOT recordings were acquired at the bedside with an NTS device (8 sources x 8 detectors, 780 and 850 nm, 10 Hz). Source .nirs files were converted to SNIRF with BIDS-NIRS sidecars, without filtering or resampling of the optical intensity signals.",
+  "description": "Continuous bedside functional near-infrared spectroscopy (fNIRS/DOT) recordings from 52 very preterm newborns monitored during the first days of life in the BabyGlucoLight clinical trial. The dataset contains 5325 raw continuous-wave SNIRF recordings across 97 participant-sessions, each with 128 amplitude channels at 780 and 850 nm sampled at 10 Hz. It is a BIDS conversion of the Research Data Unipd release and supports research on neonatal brain monitoring in relation to glucose fluctuations.",
+  "methods_description": "Continuous-wave fNIRS/DOT recordings acquired at the bedside with 8 sources and 8 detectors (780 and 850 nm) at 10 Hz. Source .nirs files were converted to BIDS-NIRS SNIRF without filtering or resampling. Sessions are ordered chronologically per participant and runs are consecutive files within an acquisition.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,13 +38,17 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D007234"
     },
     {
-      "term": "neonatal monitoring"
+      "term": "Hypoglycemia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007003"
     },
     {
-      "term": "glucose"
+      "term": "Hyperglycemia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006943"
     },
     {
-      "term": "clinical trial"
+      "term": "neonatal brain monitoring"
     }
   ],
   "related_identifiers": [
@@ -90,13 +94,15 @@
     "nirs"
   ],
   "sizes": [
-    "154 GB (5326 files)"
+    "229 GB (7935 files)"
   ],
   "formats": [
+    ".html",
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a2dc4739ed45de1cbf96c23b9043021498f7bfb3b032935bbced3fe25d47eac2"
+  "source_hash": "bfb8f636860481b9acf76b5c6a524624003ef8efab0bc49c8d00d25d9c2eebfd"
 }
