@@ -4,12 +4,12 @@
 
 Continuous bedside functional near-infrared spectroscopy (fNIRS) recordings from 52 very preterm newborns (`sub-PD01` through `sub-PD60`, with gaps) monitored during the first days of life in the BabyGlucoLight clinical trial, converted from the Research Data Unipd record "Raw data of the BabyGlucoLight project" (`doi:10.25430/researchdata.cab.unipd.it.00001676`).
 
-This deposit holds the successfully converted subset of the fNIRS modality of the source release (5,325 converted recordings; 10 further source files could not be converted, see Known limitations): continuous SNIRF recordings across 97 participant-sessions (`task-monitoring`), each with 128 continuous-wave amplitude channels (8 sources x 8 detectors at 780.0 nm and 850.0 nm) sampled at 10.0 Hz.
+This deposit holds the successfully converted subset of the fNIRS modality of the source release (5325 converted recordings; 10 further source files could not be converted, see Known limitations): continuous SNIRF recordings across 97 participant-sessions (`task-monitoring`), each with 128 continuous-wave amplitude channels (8 sources x 8 detectors at 780.0 nm and 850.0 nm) sampled at 10.0 Hz.
 
 ## What this conversion includes
 
 - Source record: "Raw data of the BabyGlucoLight project" (Brigadoi et al., Research Data Unipd, 2025), https://researchdata.cab.unipd.it/id/eprint/1676 (`doi:10.25430/researchdata.cab.unipd.it.00001676`). The record has no version number; its landing page lists 63 files and was last modified on 3 December 2025, before this conversion was made.
-- Source files converted: the 59 participant zip archives of the record (`PD<NN>.zip`, or `PD<NN>_1.zip` and `PD<NN>_2.zip` for 7 of the participant codes), covering 52 participant codes. Together they hold 5,335 `.nirs` files, which according to the source readme are the recordings of the NTS device. 5,325 of them were converted; 10 were not (see Known limitations).
+- Source files converted: the 59 participant zip archives of the record (`PD<NN>.zip`, or `PD<NN>_1.zip` and `PD<NN>_2.zip` for 7 of the participant codes), covering 52 participant codes. Together they hold 5,335 `.nirs` files, which according to the source readme are the recordings of the NTS device. 5325 of them were converted; 10 were not (see Known limitations).
 - Modality: fNIRS/DOT only. Each converted file is a continuous-wave raw optical intensity recording at 780 nm and 850 nm, written as SNIRF (`*_nirs.snirf`) with BIDS-NIRS sidecars (`*_nirs.json`, `*_channels.tsv`, and session-level `*_optodes.tsv` / `*_coordsystem.json`). No haemoglobin concentrations, reconstructed images or other derived data are included.
 - Not included (they remain at Research Data Unipd under the same DOI): `CGM.xlsx` (continuous glucose monitoring data), `Database clinico e metabolomica.xlsx` (clinical and metabolomic data), `neurodevelopment.zip` (neurodevelopmental outcome raw data at 12 and 24 months) and the record's `readme.txt`; the acquisition dates and times contained in the source `.nirs` file names; and the 10 unconverted `.nirs` files.
 - Separate subsets of the same trial: two other Research Data Unipd records hold data from the same trial and are not sources of this conversion. "fNIRS (DOT) data of the BabyGlucoLight clinical trial for rsFC" (Perkins et al., 2025, `doi:10.25430/researchdata.cab.unipd.it.00001655`) holds per-patient NIRS data for the first and last resting-state functional connectivity (rsFC) time windows of 12 patients, and is also available on NEMAR as a separate dataset. "fNIRS & glucose hypoglycemic data of the BabyGlucoLight clinical trial" (Perkins et al., 2025, `doi:10.25430/researchdata.cab.unipd.it.00001518`) is a further separate record.
@@ -24,14 +24,14 @@ This deposit holds the successfully converted subset of the fNIRS modality of th
 
 ## Contents
 
-- Participants: 52 (`sub-PD01` through `sub-PD60`, with gaps; `participants.tsv` maps `participant_id` to upstream archive code `source_id`, documented in `participants.json`).
-- Sessions and recordings: 97 sessions and 5,325 continuous SNIRF recordings (`nirs/`, `task-monitoring`), sampled at 10.0 Hz.
+- Participants: 52 (`sub-PD01` through `sub-PD60`, with gaps; `participants.tsv` lists the 52 `participant_id` entries, documented in `participants.json`).
+- Sessions and recordings: 97 sessions and 5325 continuous SNIRF recordings (`nirs/`, `task-monitoring`), sampled at 10.0 Hz.
 - Channels and optodes: 128 continuous-wave amplitude channels (`NIRSCWAMPLITUDE`, 8 sources x 8 detectors, nominal wavelengths 780.0 nm and 850.0 nm; `units` = `n/a`). Flat 2-D probe layouts (`x`, `y`; `z` absent) are stored in 97 session-level `*_coordsystem.json` / `*_optodes.tsv` files (`NIRSCoordinateSystem`: `Other`, `NIRSCoordinateUnits`: `n/a`).
 - Structure of this copy (revised 2026-11-28):
   - One subject per participant code of the source release: `sub-PD<NN>` is the participant code `PD<NN>` (zip archives `PD<NN>.zip`, or `PD<NN>_1.zip` and `PD<NN>_2.zip`). The release holds 52 participant codes (`PD01` to `PD60`, with gaps).
   - `ses-<k>`: the k-th acquisition of that participant in chronological order of the acquisition start time given in the source file names. The acquisition dates and times themselves are not included in this copy.
   - `run-<k>`: the k-th consecutive file of that acquisition (the source splits each acquisition into numbered `.nirs` files; the file without a number is `run-1`).
-  - This release holds all 52 participants and 5,325 successfully converted recordings of the source release (10 further source files could not be converted) (earlier revisions held only archives `PD01` to `PD35`).
+  - This release holds all 52 participants and 5325 successfully converted recordings of the source release (10 further source files could not be converted) (earlier revisions held only archives `PD01` to `PD35`).
 
 ## Conversion
 
@@ -40,7 +40,7 @@ Each source `.nirs` file from the Research Data Unipd participant zip archives (
 ## Known limitations
 
 - 10 source file(s) were not converted because their time vector is not strictly increasing (the file cannot be represented as a valid recording without changing its time axis). The individual source file names are not listed here.
-- The internal `SubjectID` tag inside earlier-converted SNIRF files still holds the pre-reorganization label and should be ignored in favor of the BIDS filename and `participants.tsv`.
+- Verified `/nirs*/metaDataTags/SubjectID` against each file name and `participants.tsv` across all 5325 SNIRF recordings: 2609 files (across 28 participants) previously held pre-reorganization `SubjectID` tags and were regenerated to match their BIDS `participant_id` (while preserving signal arrays and anonymized `MeasurementDate`/`MeasurementTime` metadata), alongside 2716 files that already matched, yielding 5325/5325 agreement.
 - Acquisition timestamps from upstream filenames are omitted for privacy; chronological order is preserved via `ses-<k>` and `run-<k>`.
 - Probe coordinates are flat 2-D (`z` absent, `NIRSCoordinateUnits` = `n/a`); physical intensity units are `n/a`. Only one recording includes a discrete `*_events.tsv` file.
 
@@ -56,9 +56,9 @@ Sabrina Brigadoi, Elena Priante, Silvia Guiducci, Chiara Lasagni, Elisa Di Giorg
 
 ## At a glance
 
-- 52 participant(s); 97 sessions; 5,325 SNIRF recording(s); 128 CW-amplitude channels (8 sources, 8 detectors; 780/850 nm) at 10.0 Hz; task(s): monitoring (conversion details in Conversion above).
+- 52 participant(s); 97 sessions; 5325 SNIRF recording(s); 128 CW-amplitude channels (8 sources, 8 detectors; 780/850 nm) at 10.0 Hz; task(s): monitoring (conversion details in Conversion above).
 
 ## Licence and ethics status (2026-12-07)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The trial was approved by the Institutional Ethics Committee of the University Hospital of Padova (4773/AO/19 AOP1813 and 5005/AO/21AOP2216) and conducted according to the Declaration of Helsinki. (pmc_html:PMC13005029 (doi:10.1038/s41598-026-37286-4)).
+- Ethics approvals recorded in dataset_description.json: The trial was approved by the Institutional Ethics Committee of the University Hospital of Padova (4773/AO/19 AOP1813 and 5005/AO/21AOP2216) and conducted according to the Declaration of Helsinki. (PMC13005029 (doi:10.1038/s41598-026-37286-4)).

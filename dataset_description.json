@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.1.6",
+  "Version": "1.1.7",
   "Authors": [
     "Sabrina Brigadoi",
     "Elena Priante",
@@ -16,7 +16,7 @@
     "Alfonso Galderisi"
   ],
   "EthicsApprovals": [
-    "The trial was approved by the Institutional Ethics Committee of the University Hospital of Padova (4773/AO/19 AOP1813 and 5005/AO/21AOP2216) and conducted according to the Declaration of Helsinki. (pmc_html:PMC13005029 (doi:10.1038/s41598-026-37286-4))"
+    "The trial was approved by the Institutional Ethics Committee of the University Hospital of Padova (4773/AO/19 AOP1813 and 5005/AO/21AOP2216) and conducted according to the Declaration of Helsinki. (PMC13005029 (doi:10.1038/s41598-026-37286-4))"
   ],
   "ReferencesAndLinks": [
     "https://researchdata.cab.unipd.it/id/eprint/1676",
@@ -26,7 +26,8 @@
   "SourceDatasets": [
     {
       "URL": "https://researchdata.cab.unipd.it/id/eprint/1676",
-      "DOI": "10.25430/researchdata.cab.unipd.it.00001676"
+      "DOI": "10.25430/researchdata.cab.unipd.it.00001676",
+      "Version": "2025-12-03"
     }
   ],
   "HowToAcknowledge": "Please cite the source data release (Brigadoi et al., \"Raw data of the BabyGlucoLight project\", Research Data Unipd, 2025, doi:10.25430/researchdata.cab.unipd.it.00001676) and Lasagni et al. 2026, Scientific Reports 16:9489 (doi:10.1038/s41598-026-37286-4), whose data availability statement points to this record."
