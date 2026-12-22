@@ -1,3 +1,7 @@
+1.1.8	2026-12-22
+  - Scrubbed template scheduler references from derivatives/neuralreport/{summary.json,report.html}.
+  - Updated README Conversion wording to note the 2609 regenerated SubjectID tags (signal arrays unchanged) and updated the record 1655 description to DOT data of reconstructed images of HbO and HbR.
+
 1.1.7	2026-12-22
   - Regenerated /nirs*/metaDataTags/SubjectID across all 2609 mismatched SNIRF files (28 participants) to match their BIDS participant_id and file names (2716 files already matched; 5325/5325 verified in agreement), and removed the README sentence instructing readers to ignore SubjectID.
   - Removed the redundant source_id crosswalk column from participants.tsv and aligned participants.json.
