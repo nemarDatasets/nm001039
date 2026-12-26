@@ -1,4 +1,5 @@
 1.1.8	2026-12-22
+  - README: added the overlap with nm001025 and with source records 1655 and 1518, corrected the descriptions of both records, and mentioned derivatives/neuralreport/.
   - Scrubbed template scheduler references from derivatives/neuralreport/{summary.json,report.html}.
   - Updated README Conversion wording to note the 2609 regenerated SubjectID tags (signal arrays unchanged) and updated the record 1655 description to DOT data of reconstructed images of HbO and HbR.
 
