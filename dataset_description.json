@@ -30,5 +30,6 @@
       "Version": "2025-12-03"
     }
   ],
-  "HowToAcknowledge": "Please cite the source data release (Brigadoi et al., \"Raw data of the BabyGlucoLight project\", Research Data Unipd, 2025, doi:10.25430/researchdata.cab.unipd.it.00001676) and Lasagni et al. 2026, Scientific Reports 16:9489 (doi:10.1038/s41598-026-37286-4), whose data availability statement points to this record."
+  "HowToAcknowledge": "Please cite the source data release (Brigadoi et al., \"Raw data of the BabyGlucoLight project\", Research Data Unipd, 2025, doi:10.25430/researchdata.cab.unipd.it.00001676) and Lasagni et al. 2026, Scientific Reports 16:9489 (doi:10.1038/s41598-026-37286-4), whose data availability statement points to this record.",
+  "DatasetDOI": "10.82901/nemar.nm001039"
 }
