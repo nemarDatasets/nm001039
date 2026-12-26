@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BabyGlucoLight: Raw fNIRS/DOT Recordings",
-  "description": "Continuous bedside functional near-infrared spectroscopy (fNIRS/diffuse optical tomography) recordings from 52 very preterm newborns monitored during the first days of life in the BabyGlucoLight clinical trial. The dataset contains 5325 continuous-wave SNIRF recordings across 97 participant-sessions, each with 128 amplitude channels at 780 and 850 nm sampled at 10 Hz. It is a BIDS conversion of the Research Data Unipd release of the raw trial data, with an automated signal-quality report included.",
-  "methods_description": "Continuous-wave fNIRS/DOT recordings were acquired at the bedside with 8 sources and 8 detectors (128 channels at 780 and 850 nm, 10 Hz). Source .nirs files were converted to BIDS-NIRS SNIRF without filtering, resampling, or modification of the optical intensity signals.",
+  "description": "Continuous bedside fNIRS/diffuse optical tomography recordings from 52 very preterm newborns monitored during the first days of life in the BabyGlucoLight clinical trial. The dataset comprises 5325 continuous-wave SNIRF recordings across 97 sessions, with 128 amplitude channels at 780 and 850 nm sampled at 10 Hz. It is a BIDS conversion of the Research Data Unipd release of raw trial data and contains no derived haemoglobin concentrations or reconstructed images.",
+  "methods_description": "Continuous-wave fNIRS/DOT recordings were acquired at the bedside with 8 sources and 8 detectors (128 channels at 780 and 850 nm) sampled at 10 Hz. Source .nirs files were converted to BIDS-NIRS SNIRF without filtering, resampling, or modification of the optical intensity signals.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -44,7 +44,7 @@
       "term": "neonatal brain monitoring"
     },
     {
-      "term": "BabyGlucoLight"
+      "term": "clinical trial"
     }
   ],
   "related_identifiers": [
@@ -100,5 +100,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b341ceacafa5a715c7df6952efa3c7cdc65acc1ed5f73bbfc55e76ff60084030"
+  "source_hash": "b4c03cd37b13ad83b3d040f12013273b71a7173fdb370cc8db61c5ad723c3230"
 }
